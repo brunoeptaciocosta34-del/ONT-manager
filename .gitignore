@@ -1,0 +1,8 @@
+dados/
+*.db
+*.db-*
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
