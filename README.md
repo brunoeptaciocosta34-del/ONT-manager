@@ -1,6 +1,12 @@
-# ONT Manager
+# ONT Manager v1.1
 
 Sistema local de controle de estoque de ONTs para administradores e técnicos, feito com Python e SQLite.
+
+A versão 1.1 inclui busca por modelo, histórico filtrado por operação em páginas de 25 registros, confirmações de ações e ajustes para telas de celular.
+
+## Acesso pelo 4G
+
+Com o Tailscale conectado no Windows e no celular à mesma rede privada, entre como administrador no PC e abra **Administração → Acesso pelo 4G → Ativar pela VPN**. Aguarde alguns segundos, atualize o painel e use o endereço exibido no celular. Mantenha o PC ligado e o ONT Manager em execução.
 
 ## Executar no Windows
 
